@@ -4,6 +4,9 @@
 .vscode/
 .claude/settings.local.json
 
+# Internal / not-for-distribution docs
+Executive Summary.pdf
+
 # Python
 __pycache__/
 *.py[cod]
